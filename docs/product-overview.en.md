@@ -61,7 +61,7 @@ The filter bar offers one-click list and board switching, split controls, and se
 - Desktop tasks, split views, previews, and Sessions can open a compact always-on-top task window for reading, sending messages, and stopping the current run. It reuses the original conversation; closing it or pressing Esc only hides the window. On macOS it can follow full-screen Spaces, and ⌘⇧J toggles the bound window. This entry is unavailable on the web. Open ordinary tasks through More → Open small window; session details keep the header button. Showing or focusing the window resynchronizes the main window’s saved theme.
 - Conversations, permissions, plans, subagent progress, code diffs, and delivery share one page. Drag the plan card within its conversation area, adjust it with arrow keys, or press Home to reset it. Subagents appear under their tool activity or live tool preview, with expandable status and execution details; records without a visible parent tool remain in a collapsed entry at the end of the conversation.
 - Play each completed assistant reply continuously at a speed adapted to its length. Reasoning and tool activity remain live while waiting for the full reply. History, synchronized records, and web polling snapshots appear in full; returning to the window shows finalized text immediately.
-- User messages show their original text by default, while agent replies render as Markdown, with preview/plain-text switching on desktop, full web, and mobile. Desktop conversation search and long-message image copying follow the current display mode.
+- User messages show their original text by default, while agent replies render as Markdown, with preview/plain-text switching on desktop, full web, and mobile. Long replies in shared desktop and full-web conversation panes start collapsed and can be expanded or collapsed while preserving the reading position. Desktop conversation search and long-message image copying follow the current display mode.
 - Image links in completed desktop replies become thumbnails that open enlarged previews. Switch chat SVG images between preview and read-only source, with text selection and copying.
 - Local video links and recognized inline-code paths in completed desktop replies show video thumbnails. Click to play from the beginning inside the message, with seeking, volume, and fullscreen controls. Videos do not autoplay and stop when leaving the conversation; unsupported files can open externally. Open the video’s containing folder directly, or hover over its name to see the full path.
 - Closed Mermaid code blocks in desktop and mobile chats and workflow output support diagram/text switching, zoom, and a fullscreen view that returns to the original position. Feishu conversation snapshots also render diagrams; unfinished code blocks retain their source.
@@ -337,10 +337,13 @@ Manage preferences and the execution environment.
 
 Follow tasks and handle key decisions away from your computer, without configuring a public server address.
 
-- View task status and agent progress.
-- Create tasks and continue conversations.
-- Handle permission requests and code acceptance.
-- Receive key status notifications.
+- Filter tasks by keyword, workspace, status, update time, and agent; page through tasks, to-dos, and inbox separately.
+- Enable smart chat to ask follow-up questions about task summaries, recent conversations, failures, changed files, and product usage. The same account can restore recent conversation and list positions within 30 minutes.
+- Review assistant proposals for creating or continuing tasks, rerunning, stopping, granting permission, accepting or discarding changes, and adding personal items before confirming on the original card. Each confirmation works once and expires after 10 minutes.
+- Create tasks in the original workspace, an isolated copy, or a feature branch, with plan or standard permissions. Choose an execution agent, model, and reasoning effort when creating or continuing a task.
+- Reply to a task card or enter direct chat to send text to that task. Continuation messages do not interrupt active runs. Send `/assistant` to return to the assistant.
+- Select the assistant’s own local agent, model, and reasoning effort, or a custom model service. Preview replies, proposals, reads, and timing in Settings without sending Feishu messages or executing actions.
+- Receive key status notifications. Queried task summaries, recent conversations, and personal items may be sent to the selected model service; use a trusted provider.
 
 ### 14. Mobile collaboration
 
