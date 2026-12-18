@@ -144,6 +144,8 @@ Keep and find historical tasks in one place.
 
 #### Local task MCP and CLI
 
+- `caravel ask` and MCP `ask_agent` provide one-shot, read-only questions through a configured agent, with model and reasoning selection and up to 10 local images. They consume model quota without binding a workspace or creating a task.
+
 - Discuss a regular task in planning mode, then use CLI/MCP to move the idle task from its original directories into separate branch copies while keeping the task and run history. With separate branches enabled, choose remote bases for the primary and linked projects, or keep selected linked projects in their original directories. Preparing directories does not start a model; verify the directories, branches, and base commits before sending the development turn.
 - Page through task runs, inspect active project registrations and pending request types, and open the desktop task window. Supported active runs accept additional text and local attachments; idle follow-ups also accept attachments and planning permissions. Sending and stopping can check the expected run. Creation and follow-up requests can reuse successful receipts with the same request ID and parameters for one hour within the same desktop process. Permission prompts and forms remain desktop actions for the user.
 - While the desktop app is running, local AI clients and terminal scripts can use task MCP or the `caravel` command to list all visible workspaces with their groups, filter tasks, and read incremental events and results for a specific run. Keeping the run ID prevents later messages from changing the query target; a finished run does not imply success or acceptance.
@@ -255,6 +257,7 @@ Assess effectiveness, cost, and opportunities to improve.
 - Claude CLI and ACP recover per-run cost from local session records and fill delayed historical costs on later turns. These are Claude’s price-based estimates, not subscription bills; missing records preserve unknown or existing values.
 - View supported account quotas and reset times. TRAE weekly quota depends on its enterprise service; unavailable data shows an error or an older snapshot.
 - Inspect installation size, stored data, memory, and CPU usage per agent. TRAE storage covers CLI data and excludes other IDE data.
+- Runtime health in the main desktop window can preview retention-based cleanup of expired tool output and images for completed tasks that are neither starred nor pinned, preserving conversations, commands, and diffs. Maintain unused uploads, Feishu snapshots, and old automatic backups; manually move old inline images to files or compact the database. Automatic cleanup is off by default and only processes new data after enabling. Unused uploads go to Trash, and the three latest automatic backups are kept.
 - **Reviews**: use time, workspace, and tag filters to generate AI summaries with evidence, achievements, issues, and next steps. Each agent call for batch analysis or the final summary can take up to 10 minutes and remains manually stoppable.
 - Export reports or turn their conclusions into prompts, lessons, workflows, or skills.
 - Rate individual replies and compare approval rates by model.
