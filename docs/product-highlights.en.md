@@ -34,7 +34,7 @@ Caravel keeps the goal, continuing conversation, plan, permissions, code diff, a
 
 Delegate work, inspect files, edit configuration, read Markdown, query databases, use Git, and review diffs in Caravel. Open IDEA, VS Code, or another specialist tool when a task needs complex debugging or a large refactor.
 
-The published macOS reference measurements below put the universal download at about 30 MB and base runtime memory at about 170 MB. The IntelliJ IDEA app on the same machine occupied about 4.1 GB, before indexes, plugins, and logs.
+Caravel keeps everyday operations in one workbench, reducing switches between tools. Check the official download page for the package size of your version and architecture.
 
 **Small edits can stay in the workbench without first starting and indexing a full IDE.**
 
@@ -166,17 +166,7 @@ The improvement comes from less waiting, switching, monitoring, and repeated exp
 
 ## Resource reference
 
-These previously published macOS measurements illustrate the order of magnitude. Usage varies by operating system, window state, configuration, and runtime. They are reference figures, not a new benchmark for this language update.
-
-| Item | Reference usage |
-|---|---:|
-| macOS universal download | About 30 MB |
-| Installed universal app | About 65 MB |
-| Caravel base runtime memory | About 170 MB |
-| With Feishu remote control enabled | About 250 MB |
-| IntelliJ IDEA app on the same machine | About 4.1 GB |
-
-Using fewer separate IDEs, database and Git clients, Markdown editors, clipboard tools, and to-do apps can release several GB of disk space and working memory in a multi-tool setup. Actual savings depend on the tools and workload.
+Check the official download page for package sizes by version and architecture. Runtime usage varies with the operating system, window state, configuration, and usage duration.
 
 Agent CLI processes still run and consume resources whether launched through Caravel or a terminal. Their usage is separate from the base Caravel interface. Isolated workspaces, attachments, snapshots, and history also grow over time.
 
