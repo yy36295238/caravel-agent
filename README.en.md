@@ -20,7 +20,7 @@ A local-first workspace for multiple AI coding agents. Projects, tasks, conversa
   &nbsp; · &nbsp;
   <a href="https://www.caravelai.top/en/#film"><strong>Watch the film</strong></a>
   &nbsp; · &nbsp;
-  <a href="https://github.com/yy36295238/caravel-agent/releases/latest"><strong>Download Caravel</strong></a>
+  <a href="https://www.caravelai.top/en/#downloads"><strong>Download Caravel</strong></a>
 </p>
 
 [![Latest Release](https://img.shields.io/github/v/release/yy36295238/caravel-agent?display_name=tag&style=flat-square&label=release&color=416fae)](https://github.com/yy36295238/caravel-agent/releases/latest)
@@ -64,18 +64,18 @@ The diagram steps through one task: the UI calls into the Rust task core, AgentD
 
 ## Get started
 
-1. [Download the installer](https://github.com/yy36295238/caravel-agent/releases/latest). On macOS, open the `.dmg` and drag **Caravel** into Applications. On Windows x64, download and run `Caravel_*_x64-setup.exe`. On Linux x64, choose AppImage or deb.
+1. [Download the installer](https://www.caravelai.top/en/#downloads). On macOS, open the `.dmg` and drag **Caravel** into Applications. On Windows x64, download and run `Caravel-setup.exe`. On Linux x64, choose AppImage or deb.
 2. Prepare Git and at least one supported agent CLI, installed and signed in or configured.
 3. Add a local project, create a task, choose an agent, and start the run.
 
-macOS, Windows, and Linux all provide the complete Caravel app with all feature modules. macOS and Windows x64 support signed in-app updates. Older Windows clients need a manual upgrade to a version with automatic update support. Windows requires Git for Windows, Node.js, and an agent CLI; on Linux, install Git, Node.js, and an agent CLI with your package manager. The Windows installer is not yet Authenticode-signed: if SmartScreen appears, verify that it came from this repository’s Releases, then choose “More info → Run anyway”. The download page identifies each platform’s actual package version; Linux updates require downloading a new package. Tasks and conversations stay on your machine; online model calls and external integrations still use the network.
+macOS, Windows, and Linux all provide the complete Caravel app with all feature modules. macOS and Windows x64 support signed in-app updates. Older Windows clients need a manual upgrade to a version with automatic update support. Windows requires Git for Windows, Node.js, and an agent CLI; on Linux, install Git, Node.js, and an agent CLI with your package manager. The Windows installer is not yet Authenticode-signed: if SmartScreen appears, verify that it came from the official website or this repository’s Releases, then choose “More info → Run anyway”. Package versions may differ by platform. To update Linux, download a new package. Tasks and conversations stay on your machine; online model calls and external integrations still use the network.
 
 Release builds send random installation and event IDs, version, OS/architecture, and startup/update event times to Caravel’s own servers for installation and activity statistics. This excludes conversations, code, paths, accounts, and hardware identifiers. Statistics run independently of automatic-update settings; development builds do not report. Counts represent application data directories, not exact people or devices.
 
 <details>
 <summary><strong>First launch blocked on macOS? Use Open Anyway or Terminal</strong></summary>
 
-The public macOS app is not yet signed with an Apple Developer ID or notarized. Verify that the installer came from this repository’s Releases and move Caravel into Applications, then use either option below.
+The public macOS app is not yet signed with an Apple Developer ID or notarized. Verify that the installer came from the official website or this repository’s Releases and move Caravel into Applications, then use either option below.
 
 **Option 1: Allow the app in System Settings**
 

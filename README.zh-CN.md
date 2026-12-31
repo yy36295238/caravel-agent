@@ -20,7 +20,7 @@
   &nbsp; · &nbsp;
   <a href="https://www.caravelai.top/#film"><strong>观看短片</strong></a>
   &nbsp; · &nbsp;
-  <a href="https://github.com/yy36295238/caravel-agent/releases/latest"><strong>下载 Caravel</strong></a>
+  <a href="https://www.caravelai.top/#downloads"><strong>下载 Caravel</strong></a>
 </p>
 
 [![Latest Release](https://img.shields.io/github/v/release/yy36295238/caravel-agent?display_name=tag&style=flat-square&label=release&color=416fae)](https://github.com/yy36295238/caravel-agent/releases/latest)
@@ -64,18 +64,18 @@ macOS（Apple Silicon / Intel）、Windows x64 与 Linux x64 · 使用你自己�
 
 ## 开始使用
 
-1. [下载安装包](https://github.com/yy36295238/caravel-agent/releases/latest)：macOS 打开 `.dmg`，将 **Caravel** 拖入「应用程序」；Windows x64 下载并运行 `Caravel_*_x64-setup.exe`；Linux x64 选择 AppImage 或 deb。
+1. [下载安装包](https://www.caravelai.top/#downloads)：macOS 打开 `.dmg`，将 **Caravel** 拖入「应用程序」；Windows x64 下载并运行 `Caravel-setup.exe`；Linux x64 选择 AppImage 或 deb。
 2. 准备 Git 和至少一个已安装、完成登录或配置的受支持 Agent CLI。
 3. 添加本地项目，创建任务，选择 Agent 并开始运行。
 
-macOS、Windows 与 Linux 均提供包含全部功能模块的 Caravel 通用版。macOS 与 Windows x64 支持应用内签名更新；旧 Windows 客户端需先手动安装支持自动更新的版本。Windows 安装前准备 Git for Windows、Node.js 和 Agent CLI，Linux 用系统包管理器安装 Git、Node.js 和 Agent CLI。Windows 安装包尚未使用 Authenticode 签名，如遇 SmartScreen 提示，确认来自本仓库 Releases 后，点击「更多信息 → 仍要运行」。下载页注明各平台安装包的实际版本，Linux 通过下载新包手动更新。任务与会话保存在本机；Agent 调用在线模型或使用外部集成时仍会联网。
+macOS、Windows 与 Linux 均提供包含全部功能模块的 Caravel 通用版。macOS 与 Windows x64 支持应用内签名更新；旧 Windows 客户端需先手动安装支持自动更新的版本。Windows 安装前准备 Git for Windows、Node.js 和 Agent CLI，Linux 用系统包管理器安装 Git、Node.js 和 Agent CLI。Windows 安装包尚未使用 Authenticode 签名，如遇 SmartScreen 提示，确认来自官网或本仓库 Releases 后，点击「更多信息 → 仍要运行」。各平台版本可能不同，Linux 通过下载新包手动更新。任务与会话保存在本机；Agent 调用在线模型或使用外部集成时仍会联网。
 
 正式版会向 Caravel 自有服务器发送随机安装及事件标识、版本、系统/架构和启动、更新事件时间，用于安装与活跃统计；不包含会话、代码、路径、账号或硬件标识。统计独立于自动更新开关，开发版不上报；数据按安装数据目录去重，不代表准确人数或设备数。
 
 <details>
 <summary><strong>首次打开被 macOS 阻止？查看「仍要打开」和终端放行命令</strong></summary>
 
-当前公开版本尚未使用 Apple Developer ID 签名和公证。确认安装包来自本仓库 Releases，并将 Caravel 放入「应用程序」后，可选择以下任一方式打开。
+当前公开版本尚未使用 Apple Developer ID 签名和公证。确认安装包来自官网或本仓库 Releases，并将 Caravel 放入「应用程序」后，可选择以下任一方式打开。
 
 **方式一：在系统设置中允许打开**
 
